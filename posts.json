@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "titulo": "Mouse Gamer RGB",
+        "conteudo": "Mouse gamer com iluminação RGB e alta precisão.",
+        "preco": 150,
+        "categoria": "Eletrônicos",
+        "data": "07\/08\/2026"
+    },
+    {
+        "id": 2,
+        "titulo": "Teclado Mecânico",
+        "conteudo": "Teclado mecânico para jogos e trabalho.",
+        "preco": 250,
+        "categoria": "Eletrônicos",
+        "data": "07\/08\/2026"
+    },
+    {
+        "id": 3,
+        "titulo": "Tênis Esportivo",
+        "conteudo": "Tênis confortável para treino e uso diário.",
+        "preco": 300,
+        "categoria": "Vestuário",
+        "data": "07\/08\/2026"
+    },
+    {
+        "id": 4,
+        "titulo": "gancho",
+        "conteudo": "a",
+        "preco": 20,
+        "categoria": "Eletrônicos",
+        "data": "07\/08\/2026"
+    },
+    {
+        "id": 5,
+        "titulo": "gancho",
+        "conteudo": "bom gancho",
+        "preco": 20,
+        "categoria": "Academia",
+        "data": "07\/08\/2026"
+    },
+    {
+        "id": 6,
+        "titulo": "mouse gamer",
+        "conteudo": "mouse gamer sem fio",
+        "preco": 700,
+        "categoria": "Eletrônicos",
+        "data": "07\/08\/2026"
+    }
+]
